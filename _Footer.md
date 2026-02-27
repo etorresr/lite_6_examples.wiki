@@ -1,3 +1,3 @@
-Tecnologico de Monterrey
-Campus Puebla
+Tecnologico de Monterrey\\
+Campus Puebla\\
 Computer Department
