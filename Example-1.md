@@ -49,7 +49,5 @@ with open('mario_gcode_0002.ngc') as gcode:
 ```
 As can be seen, the reference plane is translated to the work space defined by the position of a piece of paper and the location of the robotic arm. The non uniformity of the work space generates some particular cases that have to be improbed. In the python code [_demo_gcode.py_](https://github.com/etorresr/lite_6_examples/blob/main/demo_gcode.py) is presented some of the special cases that has been taken into account for our exercise.
 
-![work space](https://github.com/etorresr/lite_6_examples/tree/main/img/f1.png)
-
-<img width="907" height="1209" alt="f1" src="https://github.com/user-attachments/assets/f4e21203-5fe3-49d6-bf19-45656081123d" />
+![work space](https://github.com/user-attachments/assets/f4e21203-5fe3-49d6-bf19-45656081123d)
 
